@@ -1,0 +1,56 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+.heading {
+    color: red;
+    text-align: center;
+    background-color: blue;
+}
+.title{
+    background-color: gray;
+    text-align: center;
+    height: 45px;
+    line-height: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.title span{
+    color: red;
+}
+
+.menu {
+    background-color: white;
+    padding: 10px;
+}
+
+.menu a {
+    background-color: lightblue;
+    color: black;
+    padding: 8px;
+    margin: 3px;
+    display: inline-block;
+    float: left;
+    text-decoration: none;
+}
+
+.menu2 {
+    background-color: white;
+    padding: 10px;
+    clear: both;
+}
+
+.menu2 a {
+    background-color: lightgreen;
+    color: black;
+    padding: 8px;
+    margin: 3px;
+    display: inline-block;
+    float: left;
+    text-decoration: none;
+}
+
+.clear {
+    clear: both;
+}
