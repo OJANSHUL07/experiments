@@ -1,0 +1,50 @@
+#container{
+    border: 1px solid black;
+    display: flex;
+    
+    justify-content:center ;
+    
+    
+    gap: 20px;
+    padding: 20px;
+    align-items: flex-start;
+}
+.box{
+    box-shadow:0 0 8px lightgray;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 200px;
+    padding: 15px;
+    background-color: white;
+    text-align: center;
+    border-radius: 8px;
+    
+    
+
+} 
+.don{
+    background-color: rgb(62, 62, 238);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 59px;
+    color: white;
+    align-items: center;
+    justify-content: center;
+   
+}
+.box{
+    margin: 2px 0px;
+    font-size: 10px;
+    color: grey;
+}
+h3{
+    color: black;
+    font-size: large;
+}
+.don{
+    font-size: large ;
+    
+}
