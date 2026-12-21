@@ -1,0 +1,38 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+.product{
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0 2px 8px lightgray;
+}
+.product img{
+    width: 100%;
+   
+    object-fit: cover;
+    border-radius: 5px;
+    aspect-ratio: 1/1;
+
+}
+@media (max-width:1024px) and (min-width:600px){
+    .container{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (max-width: 600px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+}
